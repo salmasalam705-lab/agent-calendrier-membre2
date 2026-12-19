@@ -1,0 +1,22 @@
+
+>> Ajoute un cours de maths demain à 14h pendant 2h
+Fonction choisie : create_event {'duration_minutes': 120, 'title': 'Cours de maths', 'time': '14:00', 'date': '2026-12-20'}
+{'status': 'ok', 'title': 'Cours de maths', 'date': '2026-12-20', 'time': '14:00', 'duration_minutes': 120}
+
+>> Qu'est-ce que j'ai de prévu vendredi ?
+Fonction choisie : list_events {'date': '2026-12-25'}
+[{'title': 'TP Cybersécurité', 'time': '10:00'}]
+
+>> Mets une réunion lundi prochain à 9h
+Fonction choisie : create_event {'duration_minutes': 60, 'title': 'Réunion', 'time': '09:00', 'date': '2026-12-21'}
+{'status': 'ok', 'title': 'Réunion', 'date': '2026-12-21', 'time': '09:00', 'duration_minutes': 60}
+
+>> Crée un rendez-vous dentiste le 25 décembre à 16h30
+Fonction choisie : create_event {'date': '2026-12-25', 'time': '16:30', 'title': 'Rendez-vous dentiste'}
+{'status': 'ok', 'title': 'Rendez-vous dentiste', 'date': '2026-12-25', 'time': '16:30', 'duration_minutes': 60}
+
+>> Mets un truc demain
+Qu'aimerais-tu planifier pour demain, et à quelle heure souhaites-tu que cela ait lieu ?
+
+>> Quel temps fait-il à Tanger ?
+Je suis un assistant d'emploi du temps et je ne peux pas consulter la météo. Je peux par contre vous aider à gérer votre calendrier (ajouter ou consulter des événements) !
